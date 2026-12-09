@@ -1,0 +1,8 @@
+COMMAND: verilator --lint-only -Wall --top-module skid_buffer -GDATA_WIDTH=8 rtl/skid_buffer.sv
+
+- V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-514-g10a6b0547 (mod)
+- Verilator: Built from 0.041 MB sources in 3 modules, into 0.028 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.078 s (elab=0.020, cvt=0.035, bld=0.000); cpu 0.029 s on 1 threads; allocated 20.652 MB
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

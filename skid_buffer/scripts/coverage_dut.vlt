@@ -1,0 +1,4 @@
+`verilator_config
+
+coverage_off -file "*tb_skid_buffer.sv"
+coverage_off -file "*tb_skid_buffer_regression.sv"

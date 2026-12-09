@@ -1,0 +1,58 @@
+COMMAND: timeout 600 builds/code_coverage/W64/Vtb_skid_buffer_regression +SEED=101 +CYCLES=1000 +VCD=waves/code_coverage/W64/seed_101.vcd +verilator+coverage+file+reports/code_coverage/W64/seed_101/coverage.dat
+
+
+========================================
+SKID BUFFER RANDOMIZED REGRESSION
+========================================
+DATA_WIDTH        : 64
+BUFFER_CAPACITY   : 2
+SEED              : 101
+INITIAL RNG STATE : 101
+CYCLES            : 1000
+VALID PROBABILITY : 80%
+READY PROBABILITY : 60%
+========================================
+
+========================================
+FUNCTIONAL COVERAGE SUMMARY
+========================================
+EMPTY -> EMPTY       : 20
+EMPTY -> BUSY        : 51
+BUSY  -> EMPTY       : 51
+BUSY  -> BUSY (HOLD) : 30
+BUSY  -> BUSY (P&P)  : 306
+BUSY  -> FULL        : 210
+FULL  -> BUSY        : 210
+FULL  -> FULL        : 131
+----------------------------------------
+Covered transitions  : 8 / 8
+Transition coverage  : 100.00%
+========================================
+
+========================================
+REGRESSION SUMMARY
+========================================
+DATA_WIDTH             : 64
+SEED                   : 101
+Random stimulus cycles : 1000
+Total monitored cycles : 1009
+Input transactions     : 567
+Output transactions    : 567
+Discarded transactions : 0
+Pending transactions   : 0
+Input stall cycles     : 293
+Output stall cycles    : 371
+Maximum output stall   : 10
+Simultaneous push/pop  : 306
+EMPTY cycles           : 71
+BUSY cycles            : 597
+FULL cycles            : 341
+========================================
+REGRESSION PASS: DATA_WIDTH=64 SEED=101 CYCLES=1000
+- tb/tb_skid_buffer_regression.sv:930: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 10us; walltime 0.005 s; speed 2.031 ms/s
+- Verilator: cpu 0.005 s on 1 threads; allocated 5 MB
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

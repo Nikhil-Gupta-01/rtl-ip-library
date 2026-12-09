@@ -1,0 +1,5 @@
+COMMAND: timeout 120 iverilog -g2012 -Wall -s tb_skid_buffer_regression -Ptb_skid_buffer_regression.DATA_WIDTH=64 -o builds/regression/W64/tb_skid_buffer_regression.vvp rtl/skid_buffer.sv tb/tb_skid_buffer_regression.sv
+
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

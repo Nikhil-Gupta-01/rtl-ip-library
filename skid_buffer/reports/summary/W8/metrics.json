@@ -1,0 +1,585 @@
+{
+  "design": "skid_buffer",
+  "generated_at": "2026-12-09T12:15:39.566209+05:30",
+  "configuration": "W8",
+  "parameters": {
+    "DATA_WIDTH": 8
+  },
+  "frontend": [
+    {
+      "stage": "Elaboration",
+      "configuration": "W8",
+      "status": "PASS",
+      "log": "reports/elaboration/W8/elaboration.log"
+    },
+    {
+      "stage": "Verible lint",
+      "configuration": "W8",
+      "status": "PASS",
+      "log": "reports/lint/W8/verible.log"
+    },
+    {
+      "stage": "Verilator lint",
+      "configuration": "W8",
+      "status": "PASS",
+      "log": "reports/lint/W8/verilator.log"
+    },
+    {
+      "stage": "Compilation",
+      "configuration": "W8",
+      "status": "PASS",
+      "log": "reports/compile/W8/compile.log"
+    },
+    {
+      "stage": "Directed simulation",
+      "configuration": "W8",
+      "status": "PASS",
+      "log": "reports/simulation/W8/simulation.log"
+    },
+    {
+      "stage": "Generic synthesis",
+      "configuration": "W8",
+      "status": "PASS",
+      "log": "reports/synthesis/W8/generic.log"
+    },
+    {
+      "stage": "Technology mapping",
+      "configuration": "W8",
+      "status": "PASS",
+      "log": "reports/synthesis/W8/technology_mapping.log"
+    },
+    {
+      "stage": "Schematic generation",
+      "configuration": "W8",
+      "status": "NOT RUN",
+      "log": "reports/synthesis/W8/schematic.log"
+    }
+  ],
+  "verification": {
+    "Regression": {
+      "run": "reports/regression",
+      "status": "PASS",
+      "total": 15,
+      "counts": {
+        "PASS": 15
+      },
+      "tests": [
+        {
+          "configuration": "W1",
+          "seed": "101",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W1",
+          "seed": "202",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W1",
+          "seed": "303",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W8",
+          "seed": "101",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W8",
+          "seed": "202",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W8",
+          "seed": "303",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W16",
+          "seed": "101",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W16",
+          "seed": "202",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W16",
+          "seed": "303",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W32",
+          "seed": "101",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W32",
+          "seed": "202",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W32",
+          "seed": "303",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W64",
+          "seed": "101",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W64",
+          "seed": "202",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W64",
+          "seed": "303",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        }
+      ]
+    },
+    "Coverage": {
+      "run": "reports/code_coverage",
+      "status": "PASS",
+      "total": 15,
+      "counts": {
+        "PASS": 15
+      },
+      "tests": [
+        {
+          "configuration": "W1",
+          "seed": "101",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W1",
+          "seed": "202",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W1",
+          "seed": "303",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W8",
+          "seed": "101",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W8",
+          "seed": "202",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W8",
+          "seed": "303",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W16",
+          "seed": "101",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W16",
+          "seed": "202",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W16",
+          "seed": "303",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W32",
+          "seed": "101",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W32",
+          "seed": "202",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W32",
+          "seed": "303",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W64",
+          "seed": "101",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W64",
+          "seed": "202",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        },
+        {
+          "configuration": "W64",
+          "seed": "303",
+          "cycles": "1000",
+          "status": "PASS",
+          "exit_code": "0"
+        }
+      ]
+    },
+    "Negative testing": {
+      "run": null,
+      "status": "NOT RUN",
+      "total": 0,
+      "counts": {},
+      "tests": []
+    },
+    "Fault injection": {
+      "run": null,
+      "status": "NOT RUN",
+      "total": 0,
+      "counts": {},
+      "tests": []
+    }
+  },
+  "coverage": {
+    "W1": {
+      "seeds": {
+        "seed_101": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W1/seed_101/coverage.info"
+        },
+        "seed_202": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W1/seed_202/coverage.info"
+        },
+        "seed_303": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W1/seed_303/coverage.info"
+        }
+      },
+      "merged": {
+        "lines_found": 60,
+        "lines_hit": 55,
+        "line_coverage_percent": 91.67,
+        "source": "reports/code_coverage/W1/merged/coverage.info",
+        "included_runs": 3
+      }
+    },
+    "W16": {
+      "seeds": {
+        "seed_101": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W16/seed_101/coverage.info"
+        },
+        "seed_202": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W16/seed_202/coverage.info"
+        },
+        "seed_303": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W16/seed_303/coverage.info"
+        }
+      },
+      "merged": {
+        "lines_found": 60,
+        "lines_hit": 55,
+        "line_coverage_percent": 91.67,
+        "source": "reports/code_coverage/W16/merged/coverage.info",
+        "included_runs": 3
+      }
+    },
+    "W32": {
+      "seeds": {
+        "seed_101": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W32/seed_101/coverage.info"
+        },
+        "seed_202": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W32/seed_202/coverage.info"
+        },
+        "seed_303": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W32/seed_303/coverage.info"
+        }
+      },
+      "merged": {
+        "lines_found": 60,
+        "lines_hit": 55,
+        "line_coverage_percent": 91.67,
+        "source": "reports/code_coverage/W32/merged/coverage.info",
+        "included_runs": 3
+      }
+    },
+    "W64": {
+      "seeds": {
+        "seed_101": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W64/seed_101/coverage.info"
+        },
+        "seed_202": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W64/seed_202/coverage.info"
+        },
+        "seed_303": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W64/seed_303/coverage.info"
+        }
+      },
+      "merged": {
+        "lines_found": 60,
+        "lines_hit": 55,
+        "line_coverage_percent": 91.67,
+        "source": "reports/code_coverage/W64/merged/coverage.info",
+        "included_runs": 3
+      }
+    },
+    "W8": {
+      "seeds": {
+        "seed_101": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W8/seed_101/coverage.info"
+        },
+        "seed_202": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W8/seed_202/coverage.info"
+        },
+        "seed_303": {
+          "lines_found": 60,
+          "lines_hit": 52,
+          "line_coverage_percent": 86.67,
+          "source": "reports/code_coverage/W8/seed_303/coverage.info"
+        }
+      },
+      "merged": {
+        "lines_found": 60,
+        "lines_hit": 55,
+        "line_coverage_percent": 91.67,
+        "source": "reports/code_coverage/W8/merged/coverage.info",
+        "included_runs": 3
+      }
+    }
+  },
+  "synthesis": {
+    "generic": {
+      "status": "PASS",
+      "source": "reports/synthesis/W8/generic.log",
+      "wires": null,
+      "wire_bits": null,
+      "cells": null,
+      "memories": null,
+      "memory_bits": null,
+      "processes": null,
+      "reported_cell_area": null
+    },
+    "mapped": {
+      "status": "PASS",
+      "source": "reports/synthesis/W8/technology_mapping.log",
+      "wires": null,
+      "wire_bits": null,
+      "cells": null,
+      "memories": null,
+      "memory_bits": null,
+      "processes": null,
+      "reported_cell_area": 815.7824
+    }
+  },
+  "physical": {
+    "status": "INCONCLUSIVE",
+    "run": "reports/physical_design/runs/RUN_W8",
+    "source": "reports/physical_design/runs/RUN_W8/final/metrics.json",
+    "metrics": {
+      "timing": {
+        "Setup worst slack": {
+          "value": 5.538028858916074,
+          "unit": "ns",
+          "source_key": "timing__setup__ws"
+        },
+        "Hold worst slack": {
+          "value": 0.20427315972479346,
+          "unit": "ns",
+          "source_key": "timing__hold__ws"
+        },
+        "Setup TNS": {
+          "value": 0,
+          "unit": "ns",
+          "source_key": "timing__setup__tns"
+        },
+        "Hold TNS": {
+          "value": 0,
+          "unit": "ns",
+          "source_key": "timing__hold__tns"
+        }
+      },
+      "area": {
+        "Standard-cell area": {
+          "value": 1631.56,
+          "unit": "um\u00b2",
+          "source_key": "design__instance__area__stdcell"
+        },
+        "Core area": {
+          "value": 33344.5,
+          "unit": "um\u00b2",
+          "source_key": "design__core__area"
+        },
+        "Die area": {
+          "value": 40000,
+          "unit": "um\u00b2",
+          "source_key": "design__die__area"
+        },
+        "Utilization": {
+          "value": 4.89306,
+          "unit": "%",
+          "source_key": "design__instance__utilization"
+        },
+        "Instance count": {
+          "value": 552,
+          "unit": "",
+          "source_key": "design__instance__count"
+        }
+      },
+      "power": {
+        "Internal power": {
+          "value": 0.27112336829304695,
+          "unit": "mW",
+          "source_key": "power__internal__total"
+        },
+        "Switching power": {
+          "value": 0.17005129484459758,
+          "unit": "mW",
+          "source_key": "power__switching__total"
+        },
+        "Leakage power": {
+          "value": 3.2273022032569543e-06,
+          "unit": "mW",
+          "source_key": "power__leakage__total"
+        },
+        "Total power": {
+          "value": 0.4411778936628252,
+          "unit": "mW",
+          "source_key": "power__total"
+        }
+      },
+      "physical_verification": {
+        "Magic DRC": {
+          "value": 0,
+          "unit": "",
+          "source_key": "magic__drc_error__count"
+        },
+        "KLayout DRC": {
+          "value": 0,
+          "unit": "",
+          "source_key": "klayout__drc_error__count"
+        },
+        "LVS errors": {
+          "value": 0,
+          "unit": "",
+          "source_key": "design__lvs_error__count"
+        },
+        "Antenna violations": {
+          "value": 0,
+          "unit": "",
+          "source_key": "route__antenna_violation__count"
+        },
+        "Routed wirelength": {
+          "value": 3249,
+          "unit": "um",
+          "source_key": "route__wirelength"
+        }
+      }
+    },
+    "gds_files": [
+      "reports/physical_design/runs/RUN_W8/final/klayout_gds/skid_buffer.klayout.gds",
+      "reports/physical_design/runs/RUN_W8/final/gds/skid_buffer.gds",
+      "reports/physical_design/runs/RUN_W8/final/mag_gds/skid_buffer.magic.gds"
+    ]
+  }
+}

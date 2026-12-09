@@ -1,0 +1,187 @@
+DESIGN TIME PRECISION: 10e-12
+PACKAGES:
+$unit package $unit 0 children, 0 classes
+    timescale = 10e0 / 10e0
+    enum sets {
+    }
+    enum names {
+    }
+SCOPES:
+skid_buffer module <skid_buffer> instance 0 children, 0 classes
+    in compilation unit $unit
+    timescale = 10e-9 / 10e-12
+    parameter netvector_t:logic signed[31:0]DATA_WIDTH = 32'sd8;
+    enum sets {
+      0x55555b2f11d0
+    }
+    enum names {
+      BUSY = 2'd1 from 0x55555b2f11d0
+      EMPTY = 2'd0 from 0x55555b2f11d0
+      FULL = 2'd2 from 0x55555b2f11d0
+    }
+    event _ivl_23; nprobe=2 scope=skid_buffer // rtl/skid_buffer.sv:103
+    event _ivl_21; nprobe=1 scope=skid_buffer // rtl/skid_buffer.sv:52
+    event _ivl_18; nprobe=2 scope=skid_buffer // rtl/skid_buffer.sv:43
+    wire /*implicit*/: _ivl_0 unpacked dims=0 pin_count=1 (local) netvector_t:bool unsigned[1:0] (eref=0, lref=0) scope=skid_buffer #(0,0,0) vector_width=2 pin_count=1
+        [0]: 0x55555b2f3560 skid_buffer._ivl_0
+    wire /*implicit*/: _ivl_11 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=skid_buffer #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55555b312720 skid_buffer.out_valid
+    wire: _ivl_13 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned[7:0] (eref=0, lref=0) scope=skid_buffer #(0,0,0) vector_width=8 pin_count=1
+        [0]: 0x55555b312b60 skid_buffer.out_data
+    wire /*implicit*/: _ivl_15 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=skid_buffer #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55555b312fa0 skid_buffer.push
+    wire /*implicit*/: _ivl_17 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=skid_buffer #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55555b313410 skid_buffer.pop
+    wire /*implicit*/: _ivl_2 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=skid_buffer #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55555b2f38f0 skid_buffer._ivl_2
+    wire /*implicit*/: _ivl_5 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=skid_buffer #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55555b2f3c20 skid_buffer.in_ready
+    wire /*implicit*/: _ivl_6 unpacked dims=0 pin_count=1 (local) netvector_t:bool unsigned[1:0] (eref=0, lref=0) scope=skid_buffer #(0,0,0) vector_width=2 pin_count=1
+        [0]: 0x55555b3120c0 skid_buffer._ivl_6
+    wire /*implicit*/: _ivl_8 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=skid_buffer #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55555b3123f0 skid_buffer._ivl_8
+    wire: clk unpacked dims=0 pin_count=1 input netvector_t:logic unsigned (eref=0, lref=0) scope=skid_buffer #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55555b313a10 skid_buffer.clk
+    reg: current_state unpacked dims=0 pin_count=1 9netenum_t (eref=5, lref=2) scope=skid_buffer #(0,0,0) vector_width=2 pin_count=1
+        [0]: 0x55555b2f3890 skid_buffer.current_state
+    wire: in_data unpacked dims=0 pin_count=1 input netvector_t:logic unsigned[7:0] (eref=3, lref=0) scope=skid_buffer #(0,0,0) vector_width=8 pin_count=1
+    uwire: in_ready unpacked dims=0 pin_count=1 output netvector_t:logic unsigned (eref=1, lref=0) scope=skid_buffer #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55555b2f3c20 skid_buffer.in_ready
+    wire: in_valid unpacked dims=0 pin_count=1 input netvector_t:logic unsigned (eref=1, lref=0) scope=skid_buffer #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55555b312fd0 skid_buffer.in_valid
+    reg: next_state unpacked dims=0 pin_count=1 9netenum_t (eref=1, lref=9) scope=skid_buffer #(0,0,0) vector_width=2 pin_count=1
+    uwire: out_data unpacked dims=0 pin_count=1 output netvector_t:logic unsigned[7:0] (eref=0, lref=0) scope=skid_buffer #(0,0,0) vector_width=8 pin_count=1
+        [0]: 0x55555b312b60 skid_buffer.out_data
+    wire: out_ready unpacked dims=0 pin_count=1 input netvector_t:logic unsigned (eref=1, lref=0) scope=skid_buffer #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55555b313440 skid_buffer.out_ready
+    uwire: out_valid unpacked dims=0 pin_count=1 output netvector_t:logic unsigned (eref=1, lref=0) scope=skid_buffer #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55555b312720 skid_buffer.out_valid
+    reg: output_reg unpacked dims=0 pin_count=1 netvector_t:logic unsigned[7:0] (eref=1, lref=4) scope=skid_buffer #(0,0,0) vector_width=8 pin_count=1
+        [0]: 0x55555b312960 skid_buffer.output_reg
+    uwire: pop unpacked dims=0 pin_count=1 netvector_t:logic unsigned (eref=4, lref=0) scope=skid_buffer #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55555b313410 skid_buffer.pop
+    uwire: push unpacked dims=0 pin_count=1 netvector_t:logic unsigned (eref=4, lref=0) scope=skid_buffer #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55555b312fa0 skid_buffer.push
+    wire: rst_n unpacked dims=0 pin_count=1 input netvector_t:logic unsigned (eref=4, lref=0) scope=skid_buffer #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55555b2f3c50 skid_buffer.rst_n
+    reg: skid_reg unpacked dims=0 pin_count=1 netvector_t:logic unsigned[7:0] (eref=1, lref=2) scope=skid_buffer #(0,0,0) vector_width=8 pin_count=1 pins_are_virtual
+ELABORATED NODES:
+constant 2'd2: _ivl_1 #(.,.,.)
+    0 pin0 O (strong0 strong1): 0x55555b2f3560 skid_buffer._ivl_0
+LPM_COMPARE (NetCompare unsigned): _ivl_3
+    0 pin0 O (strong0 strong1): 
+    1 pin1 O (strong0 strong1): 
+    2 pin2 O (strong0 strong1): 
+    3 pin3 O (strong0 strong1): 0x55555b2f38f0 skid_buffer._ivl_2
+    4 pin4 O (strong0 strong1): 
+    5 pin5 O (strong0 strong1): 
+    6 pin6 I (strong0 strong1): 0x55555b2f3890 skid_buffer.current_state
+    7 pin7 I (strong0 strong1): 0x55555b2f3560 skid_buffer._ivl_0
+logic: and #(0,0,0) _ivl_4 scope=skid_buffer
+    0 pin0 O (strong0 strong1): 0x55555b2f3c20 skid_buffer.in_ready
+    1 pin1 I (strong0 strong1): 0x55555b2f3c50 skid_buffer.rst_n
+    2 pin2 I (strong0 strong1): 0x55555b2f38f0 skid_buffer._ivl_2
+constant 2'd0: _ivl_7 #(.,.,.)
+    0 pin0 O (strong0 strong1): 0x55555b3120c0 skid_buffer._ivl_6
+LPM_COMPARE (NetCompare unsigned): _ivl_9
+    0 pin0 O (strong0 strong1): 
+    1 pin1 O (strong0 strong1): 
+    2 pin2 O (strong0 strong1): 
+    3 pin3 O (strong0 strong1): 0x55555b3123f0 skid_buffer._ivl_8
+    4 pin4 O (strong0 strong1): 
+    5 pin5 O (strong0 strong1): 
+    6 pin6 I (strong0 strong1): 0x55555b2f3890 skid_buffer.current_state
+    7 pin7 I (strong0 strong1): 0x55555b3120c0 skid_buffer._ivl_6
+logic: and #(0,0,0) _ivl_10 scope=skid_buffer
+    0 pin0 O (strong0 strong1): 0x55555b312720 skid_buffer.out_valid
+    1 pin1 I (strong0 strong1): 0x55555b2f3c50 skid_buffer.rst_n
+    2 pin2 I (strong0 strong1): 0x55555b3123f0 skid_buffer._ivl_8
+NetBUFZ: _ivl_12 scope=skid_buffer delay=(0,0,0) width=8 non-transparent
+    0 pin0 O (strong0 strong1): 0x55555b312b60 skid_buffer.out_data
+    1 pin1 I (strong0 strong1): 0x55555b312960 skid_buffer.output_reg
+logic: and #(0,0,0) _ivl_14 scope=skid_buffer
+    0 pin0 O (strong0 strong1): 0x55555b312fa0 skid_buffer.push
+    1 pin1 I (strong0 strong1): 0x55555b2f3c20 skid_buffer.in_ready
+    2 pin2 I (strong0 strong1): 0x55555b312fd0 skid_buffer.in_valid
+logic: and #(0,0,0) _ivl_16 scope=skid_buffer
+    0 pin0 O (strong0 strong1): 0x55555b313410 skid_buffer.pop
+    1 pin1 I (strong0 strong1): 0x55555b313440 skid_buffer.out_ready
+    2 pin2 I (strong0 strong1): 0x55555b312720 skid_buffer.out_valid
+posedge -> _ivl_18; 
+    0 pin0 I (strong0 strong1): 0x55555b313a10 skid_buffer.clk
+negedge -> _ivl_18; 
+    0 pin0 I (strong0 strong1): 0x55555b2f3c50 skid_buffer.rst_n
+anyedge -> _ivl_21; 
+    0 pin0 I (strong0 strong1): 0x55555b2f3890 skid_buffer.current_state
+    1 pin1 I (strong0 strong1): 0x55555b312fa0 skid_buffer.push
+    2 pin2 I (strong0 strong1): 0x55555b313410 skid_buffer.pop
+posedge -> _ivl_23; 
+    0 pin0 I (strong0 strong1): 0x55555b313a10 skid_buffer.clk
+negedge -> _ivl_23; 
+    0 pin0 I (strong0 strong1): 0x55555b2f3c50 skid_buffer.rst_n
+ELABORATED BRANCHES:
+ELABORATED PROCESSES:
+always_ff  /* rtl/skid_buffer.sv:103 in skid_buffer */
+  @(_ivl_23)  // rtl/skid_buffer.sv:103
+    if (!(rst_n))
+        begin
+            {output_reg} <= 8'd0;
+            {skid_reg} <= 8'd0;
+        end
+    else
+        case (current_state[1:0])
+          <EMPTY=2'd0, wid=2>:
+              if (push)
+                  {output_reg} <= in_data[7:0];
+          <BUSY=2'd1, wid=2>:
+              case ({push, pop})
+                2'd2:
+                    {skid_reg} <= in_data[7:0];
+                2'd3:
+                    {output_reg} <= in_data[7:0];
+                default:
+                    begin
+                    end
+              endcase
+          <FULL=2'd2, wid=2>:
+              if (pop)
+                  {output_reg} <= skid_reg[7:0];
+          default:
+              begin
+              end
+        endcase
+always_comb  /* rtl/skid_buffer.sv:52 in skid_buffer */
+  (* _ivl_schedule_push = 'sd1 *)
+  @(_ivl_21)  // rtl/skid_buffer.sv:52
+    begin
+        {next_state} = current_state[1:0];
+        case (current_state[1:0])
+          <EMPTY=2'd0, wid=2>:
+              if (push)
+                  {next_state} = <BUSY=2'd1, wid=2>;
+          <BUSY=2'd1, wid=2>:
+              case ({push, pop})
+                2'd0:
+                    {next_state} = <BUSY=2'd1, wid=2>;
+                2'd1:
+                    {next_state} = <EMPTY=2'd0, wid=2>;
+                2'd2:
+                    {next_state} = <FULL=2'd2, wid=2>;
+                2'd3:
+                    {next_state} = <BUSY=2'd1, wid=2>;
+                default:
+                    {next_state} = <BUSY=2'd1, wid=2>;
+              endcase
+          <FULL=2'd2, wid=2>:
+              if (pop)
+                  {next_state} = <BUSY=2'd1, wid=2>;
+          default:
+              {next_state} = <EMPTY=2'd0, wid=2>;
+        endcase
+    end
+always_ff  /* rtl/skid_buffer.sv:43 in skid_buffer */
+  @(_ivl_18)  // rtl/skid_buffer.sv:43
+    if (!(rst_n))
+        {current_state} <= <EMPTY=2'd0, wid=2>;
+    else
+        {current_state} <= next_state[1:0];

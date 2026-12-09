@@ -1,0 +1,12 @@
+COMMAND: verilator_coverage --report summary reports/code_coverage/W16/seed_101/coverage.dat
+
+Coverage Summary:
+  line      :  90.3% ( 28/ 31)
+  toggle    :  99.3% (151/152)
+  branch    :  89.3% ( 25/ 28)
+  expr      : 100.0% ( 16/ 16)
+  fsm_state : 100.0% (  3/  3)
+  fsm_arc   : 100.0% (  2/  2)
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

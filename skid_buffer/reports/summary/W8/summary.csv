@@ -1,0 +1,33 @@
+category,metric,value,unit,evidence
+frontend,Elaboration,PASS,,reports/elaboration/W8/elaboration.log
+frontend,Verible lint,PASS,,reports/lint/W8/verible.log
+frontend,Verilator lint,PASS,,reports/lint/W8/verilator.log
+frontend,Compilation,PASS,,reports/compile/W8/compile.log
+frontend,Directed simulation,PASS,,reports/simulation/W8/simulation.log
+frontend,Generic synthesis,PASS,,reports/synthesis/W8/generic.log
+frontend,Technology mapping,PASS,,reports/synthesis/W8/technology_mapping.log
+frontend,Schematic generation,NOT RUN,,reports/synthesis/W8/schematic.log
+verification,Regression,PASS,,reports/regression
+verification,Regression: PASS,15,tests,reports/regression
+verification,Coverage,PASS,,reports/code_coverage
+verification,Coverage: PASS,15,tests,reports/code_coverage
+verification,Negative testing,NOT RUN,,
+verification,Fault injection,NOT RUN,,
+timing,Setup worst slack,5.538028858916074,ns,reports/physical_design/runs/RUN_W8/final/metrics.json
+timing,Hold worst slack,0.20427315972479346,ns,reports/physical_design/runs/RUN_W8/final/metrics.json
+timing,Setup TNS,0,ns,reports/physical_design/runs/RUN_W8/final/metrics.json
+timing,Hold TNS,0,ns,reports/physical_design/runs/RUN_W8/final/metrics.json
+area,Standard-cell area,1631.56,um²,reports/physical_design/runs/RUN_W8/final/metrics.json
+area,Core area,33344.5,um²,reports/physical_design/runs/RUN_W8/final/metrics.json
+area,Die area,40000,um²,reports/physical_design/runs/RUN_W8/final/metrics.json
+area,Utilization,4.89306,%,reports/physical_design/runs/RUN_W8/final/metrics.json
+area,Instance count,552,,reports/physical_design/runs/RUN_W8/final/metrics.json
+power,Internal power,0.27112336829304695,mW,reports/physical_design/runs/RUN_W8/final/metrics.json
+power,Switching power,0.17005129484459758,mW,reports/physical_design/runs/RUN_W8/final/metrics.json
+power,Leakage power,3.2273022032569543e-06,mW,reports/physical_design/runs/RUN_W8/final/metrics.json
+power,Total power,0.4411778936628252,mW,reports/physical_design/runs/RUN_W8/final/metrics.json
+physical_verification,Magic DRC,0,,reports/physical_design/runs/RUN_W8/final/metrics.json
+physical_verification,KLayout DRC,0,,reports/physical_design/runs/RUN_W8/final/metrics.json
+physical_verification,LVS errors,0,,reports/physical_design/runs/RUN_W8/final/metrics.json
+physical_verification,Antenna violations,0,,reports/physical_design/runs/RUN_W8/final/metrics.json
+physical_verification,Routed wirelength,3249,um,reports/physical_design/runs/RUN_W8/final/metrics.json

@@ -1,0 +1,7 @@
+read_verilog -sv "rtl/skid_buffer.sv"
+hierarchy -check -top skid_buffer -chparam DATA_WIDTH 8
+synth -top skid_buffer
+check -assert
+stat
+write_verilog -noattr "reports/synthesis/W8/netlists/skid_buffer_generic.v"
+write_json "reports/synthesis/W8/netlists/skid_buffer_generic.json"

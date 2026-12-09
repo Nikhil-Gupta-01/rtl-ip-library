@@ -1,0 +1,3 @@
+reports/code_coverage/W64/seed_101/coverage.dat
+reports/code_coverage/W64/seed_202/coverage.dat
+reports/code_coverage/W64/seed_303/coverage.dat

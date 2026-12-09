@@ -1,0 +1,31 @@
+========================================
+CODE COVERAGE CONFIGURATION
+========================================
+Design         : skid_buffer
+Run ID         : coverage
+Testbench      : tb_skid_buffer_regression
+Configurations : W1 W8 W16 W32 W64
+Seeds          : 101 202 303
+Cycles         : 1000
+Timeout        : 600 seconds
+Merge coverage : true
+Planned runs   : 15
+========================================
+
+========================================
+CODE COVERAGE SUMMARY
+========================================
+Planned runs         : 15
+Passed simulations   : 15
+Failed simulations   : 0
+Timed out            : 0
+Blocked simulations  : 0
+Compilation failures : 0
+Report failures      : 0
+
+Reports   : reports/code_coverage
+Builds    : builds/code_coverage
+Waveforms : waves/code_coverage
+CSV       : reports/code_coverage/summary.csv
+========================================
+CODE COVERAGE FLOW PASSED

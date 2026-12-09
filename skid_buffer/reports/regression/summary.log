@@ -1,0 +1,31 @@
+========================================
+REGRESSION CONFIGURATION
+========================================
+Design         : skid_buffer
+Run ID         : regression
+Testbench      : tb_skid_buffer_regression
+Configurations : W1 W8 W16 W32 W64
+Seeds          : 101 202 303
+Cycles         : 1000
+Timeout        : 120 seconds
+Waveform policy: always
+Planned tests  : 15
+========================================
+
+========================================
+REGRESSION SUMMARY
+========================================
+Planned tests       : 15
+Executed tests      : 15
+Passed              : 15
+Failed              : 0
+Timed out           : 0
+Blocked             : 0
+Compilation failures: 0
+
+Reports   : reports/regression
+Builds    : builds/regression
+Waveforms : waves/regression
+CSV       : reports/regression/summary.csv
+========================================
+ALL REGRESSION TESTS PASSED

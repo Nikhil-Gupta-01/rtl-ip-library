@@ -1,0 +1,103 @@
+COMMAND: timeout 120 vvp builds/W8/tb_skid_buffer.vvp +VCD=waves/W8/skid_buffer.vcd
+
+VCD info: dumpfile waves/W8/skid_buffer.vcd opened for output.
+
+========================================
+SKID BUFFER DIRECTED VERIFICATION
+DATA_WIDTH = 8
+CAPACITY   = 2
+========================================
+
+========================================
+RUNNING: SB-01: Initial reset
+========================================
+PASS: SB-01: Initial reset
+
+========================================
+RUNNING: SB-02: Empty buffer
+========================================
+PASS: SB-02: Empty buffer
+
+========================================
+RUNNING: SB-03: Single transaction
+========================================
+PASS: SB-03: Single transaction
+
+========================================
+RUNNING: SB-04: Continuous traffic
+========================================
+PASS: SB-04: Continuous traffic
+
+========================================
+RUNNING: SB-05: Sudden backpressure
+========================================
+PASS: SB-05: Sudden backpressure
+
+========================================
+RUNNING: SB-06: Full buffer
+========================================
+PASS: SB-06: Full buffer
+
+========================================
+RUNNING: SB-07: Long downstream stall
+========================================
+PASS: SB-07: Long downstream stall
+
+========================================
+RUNNING: SB-08: Full buffer recovery
+========================================
+PASS: SB-08: Full buffer recovery
+
+========================================
+RUNNING: SB-09: Simultaneous push and pop
+========================================
+PASS: SB-09: Simultaneous push and pop
+
+========================================
+RUNNING: SB-10: Intermittent backpressure
+========================================
+PASS: SB-10: Intermittent backpressure
+
+========================================
+RUNNING: SB-11: Input valid gaps
+========================================
+PASS: SB-11: Input valid gaps
+
+========================================
+RUNNING: SB-12: Reset during BUSY
+========================================
+PASS: SB-12: Reset during BUSY
+
+========================================
+RUNNING: SB-13: Reset during FULL
+========================================
+PASS: SB-13: Reset during FULL
+
+========================================
+RUNNING: SB-14: Complete buffer drain
+========================================
+PASS: SB-14: Complete buffer drain
+
+========================================
+RUNNING: SB-15: Identical payloads
+========================================
+PASS: SB-15: Identical payloads
+
+========================================
+SKID BUFFER VERIFICATION SUMMARY
+========================================
+DATA_WIDTH             : 8
+Directed tests passed  : 15 / 15
+Input transactions     : 98
+Output transactions    : 95
+Discarded during reset : 3
+Pending transactions   : 0
+Simultaneous push/pop  : 49
+Output stall cycles    : 81
+Full buffer cycles     : 80
+========================================
+ALL DIRECTED SKID BUFFER TESTS PASSED
+tb/tb_skid_buffer.sv:1013: $finish called at 3036000 (1ps)
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

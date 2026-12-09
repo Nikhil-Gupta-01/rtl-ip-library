@@ -1,0 +1,5 @@
+COMMAND: verilator_coverage --write reports/code_coverage/W1/merged/coverage.dat reports/code_coverage/W1/seed_101/coverage.dat reports/code_coverage/W1/seed_202/coverage.dat reports/code_coverage/W1/seed_303/coverage.dat
+
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

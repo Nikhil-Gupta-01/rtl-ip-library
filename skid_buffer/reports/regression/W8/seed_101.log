@@ -1,0 +1,56 @@
+COMMAND: timeout 120 vvp builds/regression/W8/tb_skid_buffer_regression.vvp +SEED=101 +CYCLES=1000 +VCD=waves/regression/W8/seed_101.vcd
+
+VCD info: dumpfile waves/regression/W8/seed_101.vcd opened for output.
+
+========================================
+SKID BUFFER RANDOMIZED REGRESSION
+========================================
+DATA_WIDTH        : 8
+BUFFER_CAPACITY   : 2
+SEED              : 101
+INITIAL RNG STATE : 101
+CYCLES            : 1000
+VALID PROBABILITY : 80%
+READY PROBABILITY : 60%
+========================================
+
+========================================
+FUNCTIONAL COVERAGE SUMMARY
+========================================
+EMPTY -> EMPTY       : 20
+EMPTY -> BUSY        : 55
+BUSY  -> EMPTY       : 55
+BUSY  -> BUSY (HOLD) : 31
+BUSY  -> BUSY (P&P)  : 309
+BUSY  -> FULL        : 209
+FULL  -> BUSY        : 209
+FULL  -> FULL        : 121
+----------------------------------------
+Covered transitions  : 8 / 8
+Transition coverage  : 100.00%
+========================================
+
+========================================
+REGRESSION SUMMARY
+========================================
+DATA_WIDTH             : 8
+SEED                   : 101
+Random stimulus cycles : 1000
+Total monitored cycles : 1009
+Input transactions     : 573
+Output transactions    : 573
+Discarded transactions : 0
+Pending transactions   : 0
+Input stall cycles     : 288
+Output stall cycles    : 361
+Maximum output stall   : 9
+Simultaneous push/pop  : 309
+EMPTY cycles           : 75
+BUSY cycles            : 604
+FULL cycles            : 330
+========================================
+REGRESSION PASS: DATA_WIDTH=8 SEED=101 CYCLES=1000
+tb/tb_skid_buffer_regression.sv:930: $finish called at 10126000 (1ps)
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

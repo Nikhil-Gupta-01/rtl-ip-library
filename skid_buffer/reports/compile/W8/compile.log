@@ -1,0 +1,5 @@
+COMMAND: iverilog -g2012 -Wall -s tb_skid_buffer -Ptb_skid_buffer.DATA_WIDTH=8 -o builds/W8/tb_skid_buffer.vvp rtl/skid_buffer.sv tb/tb_skid_buffer.sv
+
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0
