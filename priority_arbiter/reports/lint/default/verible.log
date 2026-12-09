@@ -1,0 +1,5 @@
+COMMAND: verible-verilog-lint --rules_config=scripts/.rules.verible rtl/priority_arbiter.sv
+
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

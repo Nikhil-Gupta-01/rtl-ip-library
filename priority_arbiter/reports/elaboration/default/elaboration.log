@@ -1,0 +1,55 @@
+COMMAND: iverilog -g2012 -Wall -s priority_arbiter -t null -v -N reports/elaboration/default/priority_arbiter_elab.net rtl/priority_arbiter.sv
+
+Icarus Verilog Preprocessor version 14.0 (devel) (s20260301-1375-gdf626f7be-dirty)
+
+Copyright (c) 1999-2026 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+Using language generation: IEEE1800-2012,no-specify,no-interconnect,xtypes,icarus-misc
+PARSING INPUT
+ ... done, 0.03 seconds.
+ELABORATING DESIGN
+ ... done, 0.01 seconds.
+RUNNING FUNCTORS
+CALCULATING ISLANDS
+ dumping netlist to reports/elaboration/default/priority_arbiter_elab.net...
+ ... done, 0 seconds.
+CODE GENERATION
+ ... invoking target_design
+ ... done, 0.01 seconds.
+STATISTICS
+lex_string: add_count=119 hit_count=37
+Icarus Verilog version 14.0 (devel) (s20260301-1375-gdf626f7be-dirty)
+
+Copyright (c) 2000-2026 Stephen Williams (steve@icarus.com)
+
+  This program is free software; you can redistribute it and/or modify
+  it under the terms of the GNU General Public License as published by
+  the Free Software Foundation; either version 2 of the License, or
+  (at your option) any later version.
+
+  This program is distributed in the hope that it will be useful,
+  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  GNU General Public License for more details.
+
+  You should have received a copy of the GNU General Public License along
+  with this program; if not, write to the Free Software Foundation, Inc.,
+  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+
+translate: /home/nikhil/purple_workspace/tools/oss-cad-suite/lib/ivl/ivlpp -v -L -Wredef-chg -F"/tmp/ivrlg220d3842e" -f"/tmp/ivrlg20d3842e" -p"/tmp/ivrli20d3842e" |/home/nikhil/purple_workspace/tools/oss-cad-suite/lib/ivl/ivl -v -N"reports/elaboration/default/priority_arbiter_elab.net" -C"/tmp/ivrlh20d3842e" -C"/home/nikhil/purple_workspace/tools/oss-cad-suite/lib/ivl/null.conf" -- -
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

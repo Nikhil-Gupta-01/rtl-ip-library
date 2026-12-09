@@ -1,0 +1,5 @@
+COMMAND: iverilog -g2012 -Wall -s tb_priority_arbiter -o builds/default/tb_priority_arbiter.vvp rtl/priority_arbiter.sv tb/tb_priority_arbiter.sv tb/priority_arbiter_checker.sv tests/exhaustive_test.sv tests/random_test.sv
+
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

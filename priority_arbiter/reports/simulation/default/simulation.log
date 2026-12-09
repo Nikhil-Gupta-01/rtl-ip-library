@@ -1,0 +1,28 @@
+COMMAND: timeout 120 vvp builds/default/tb_priority_arbiter.vvp +VCD=waves/default/priority_arbiter.vcd
+
+================================
+Starting 4-bit Exhaustive Test
+================================
+================================
+Starting 8-bit Verification
+================================
+VCD info: dumpfile waves/default/priority_arbiter.vcd opened for output.
+================================
+PASS: 4-bit Exhaustive Test
+Total vectors checked: 16
+================================
+================================
+PASS: 8-bit Verification
+Directed vectors: 12
+Random vectors: 256
+Total vectors: 268
+================================
+================================
+PRIORITY ENCODER REGRESSION PASS
+4-bit Exhaustive Test : PASS
+8-bit Randomized Test : PASS
+================================
+tb/tb_priority_arbiter.sv:42: $finish called at 268000 (1ps)
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

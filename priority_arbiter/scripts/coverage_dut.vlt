@@ -1,0 +1,4 @@
+`verilator_config
+
+coverage_off -file "*tb_priority_arbiter.sv"
+coverage_off -file "*tb_priority_arbiter_regression.sv"

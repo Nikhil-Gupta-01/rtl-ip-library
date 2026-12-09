@@ -1,0 +1,49 @@
+DESIGN TIME PRECISION: 10e-12
+PACKAGES:
+$unit package $unit 0 children, 0 classes
+    timescale = 10e0 / 10e0
+    enum sets {
+    }
+    enum names {
+    }
+SCOPES:
+priority_arbiter module <priority_arbiter> instance 0 children, 0 classes
+    in compilation unit $unit
+    timescale = 10e-9 / 10e-12
+    parameter netvector_t:logic signed[31:0]REQ_WIDTH = 32'sd4;
+    enum sets {
+    }
+    enum names {
+    }
+    event _ivl_2; nprobe=1 scope=priority_arbiter // rtl/priority_arbiter.sv:15
+    reg: Grant unpacked dims=0 pin_count=1 output netvector_t:logic unsigned[3:0] (eref=1, lref=2) scope=priority_arbiter #(0,0,0) vector_width=4 pin_count=1
+    wire: REQ unpacked dims=0 pin_count=1 input netvector_t:logic unsigned[3:0] (eref=2, lref=0) scope=priority_arbiter #(0,0,0) vector_width=4 pin_count=1
+        [0]: 0x555570e9d860 priority_arbiter.REQ
+    wire /*implicit*/: _ivl_1 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=priority_arbiter #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x555570e9d830 priority_arbiter.valid
+    reg: i unpacked dims=0 pin_count=1 netvector_t:logic signed[31:0] (eref=4, lref=2) scope=priority_arbiter #(0,0,0) vector_width=32 pin_count=1
+    uwire: valid unpacked dims=0 pin_count=1 output netvector_t:logic unsigned (eref=0, lref=0) scope=priority_arbiter #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x555570e9d830 priority_arbiter.valid
+ELABORATED NODES:
+reduction logic: or #(0,0,0) _ivl_0 scope=priority_arbiter
+    0 pin0 O (strong0 strong1): 0x555570e9d830 priority_arbiter.valid
+    1 pin1 I (strong0 strong1): 0x555570e9d860 priority_arbiter.REQ
+anyedge -> _ivl_2; 
+    0 pin0 I (strong0 strong1): 0x555570e9d860 priority_arbiter.REQ
+ELABORATED BRANCHES:
+ELABORATED PROCESSES:
+always_comb  /* rtl/priority_arbiter.sv:15 in priority_arbiter */
+  (* _ivl_schedule_push = 'sd1 *)
+  @(_ivl_2)  // rtl/priority_arbiter.sv:15
+    begin
+        {Grant} = 4'sd0;
+        FOR LOOP index=i, init_expr=32'sd0, condition=(+i[31:0])<(<REQ_WIDTH=32'sd4, wid=32>)
+            Init Statement {
+                {i} = 32'sd0;
+            }
+            if ((<select=REQ[3:0][+i[31:0]+:1] expr_type=logic>)&&((<select=Grant[3:0][(0)+:32] expr_type=logic>)==(32'b00000000000000000000000000000000)))
+                {Grant[+i[31:0] +: 1]} = 1'd1;
+            Step Statement {
+                {i} = (+i[31:0])+(32'sd1);
+            }
+    end
