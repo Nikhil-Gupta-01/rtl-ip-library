@@ -1,0 +1,168 @@
+DESIGN TIME PRECISION: 10e-12
+PACKAGES:
+$unit package $unit 0 children, 0 classes
+    timescale = 10e0 / 10e0
+    enum sets {
+    }
+    enum names {
+    }
+SCOPES:
+sync_fifo module <sync_fifo> instance 0 children, 0 classes
+    in compilation unit $unit
+    timescale = 10e-9 / 10e-12
+    parameter netvector_t:logic signed[31:0]ADDR_WIDTH = 32'sd4;
+    parameter netvector_t:logic signed[31:0]DATA_WIDTH = 32'sd8;
+    parameter netvector_t:logic signed[31:0]FIFO_DEPTH = 32'sd16;
+    parameter netvector_t:logic signed[31:0]PTR_WIDTH = 32'sd5;
+    enum sets {
+    }
+    enum names {
+    }
+    event _ivl_28; nprobe=1 scope=sync_fifo // rtl/sync_fifo.sv:58
+    event _ivl_26; nprobe=1 scope=sync_fifo // rtl/sync_fifo.sv:47
+    wire /*implicit*/: _ivl_0 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b5440 sync_fifo.empty
+    wire: _ivl_11 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned[3:0] (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=4 pin_count=1
+        [0]: 0x55556a4b6be0 sync_fifo._ivl_11
+    wire /*implicit*/: _ivl_12 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b6ef0 sync_fifo._ivl_12
+    wire /*implicit*/: _ivl_15 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b7220 sync_fifo.full
+    wire /*implicit*/: _ivl_16 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned[4:0] (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=5 pin_count=1
+        [0]: 0x55556a4b7590 sync_fifo.occupancy
+    wire /*implicit*/: _ivl_19 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b7a60 sync_fifo._ivl_19
+    wire /*implicit*/: _ivl_21 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b7d20 sync_fifo.wr_accept
+    wire /*implicit*/: _ivl_23 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b8110 sync_fifo._ivl_23
+    wire /*implicit*/: _ivl_25 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b8440 sync_fifo.rd_accept
+    wire: _ivl_3 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned[0:0] (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b5f50 sync_fifo._ivl_3
+    wire: _ivl_5 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned[0:0] (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b6210 sync_fifo._ivl_5
+    wire /*implicit*/: _ivl_6 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b6520 sync_fifo._ivl_6
+    wire: _ivl_9 unpacked dims=0 pin_count=1 (local) netvector_t:logic unsigned[3:0] (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=4 pin_count=1
+        [0]: 0x55556a4b6890 sync_fifo._ivl_9
+    wire: clk unpacked dims=0 pin_count=1 input netvector_t:logic unsigned (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b9100 sync_fifo.clk
+    wire: data_in unpacked dims=0 pin_count=1 input netvector_t:logic unsigned[7:0] (eref=1, lref=0) scope=sync_fifo #(0,0,0) vector_width=8 pin_count=1
+    reg: data_out unpacked dims=0 pin_count=1 output netvector_t:logic unsigned[7:0] (eref=0, lref=2) scope=sync_fifo #(0,0,0) vector_width=8 pin_count=1 pins_are_virtual
+    uwire: empty unpacked dims=0 pin_count=1 output netvector_t:logic unsigned (eref=1, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b5440 sync_fifo.empty
+    uwire: full unpacked dims=0 pin_count=1 output netvector_t:logic unsigned (eref=1, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b7220 sync_fifo.full
+    reg: memory[0:15] unpacked dims=1 pin_count=16 netvector_t:logic unsigned[7:0] (eref=1, lref=1) scope=sync_fifo #(0,0,0) vector_width=8 pin_count=16 pins_are_virtual
+    uwire: occupancy unpacked dims=0 pin_count=1 output netvector_t:logic unsigned[4:0] (eref=0, lref=0) scope=sync_fifo #(0,0,0) vector_width=5 pin_count=1
+        [0]: 0x55556a4b7590 sync_fifo.occupancy
+    uwire: rd_accept unpacked dims=0 pin_count=1 netvector_t:logic unsigned (eref=2, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b8440 sync_fifo.rd_accept
+    wire: rd_en unpacked dims=0 pin_count=1 input netvector_t:logic unsigned (eref=1, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b8470 sync_fifo.rd_en
+    reg: rd_ptr unpacked dims=0 pin_count=1 netvector_t:logic unsigned[4:0] (eref=6, lref=2) scope=sync_fifo #(0,0,0) vector_width=5 pin_count=1
+        [0]: 0x55556a4b53e0 sync_fifo.rd_ptr
+    reg: rd_valid unpacked dims=0 pin_count=1 output netvector_t:logic unsigned (eref=0, lref=2) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1 pins_are_virtual
+    wire: rst_n unpacked dims=0 pin_count=1 input netvector_t:logic unsigned (eref=2, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+    uwire: wr_accept unpacked dims=0 pin_count=1 netvector_t:logic unsigned (eref=1, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b7d20 sync_fifo.wr_accept
+    wire: wr_en unpacked dims=0 pin_count=1 input netvector_t:logic unsigned (eref=1, lref=0) scope=sync_fifo #(0,0,0) vector_width=1 pin_count=1
+        [0]: 0x55556a4b7d50 sync_fifo.wr_en
+    reg: wr_ptr unpacked dims=0 pin_count=1 netvector_t:logic unsigned[4:0] (eref=6, lref=2) scope=sync_fifo #(0,0,0) vector_width=5 pin_count=1
+        [0]: 0x55556a4b5380 sync_fifo.wr_ptr
+ELABORATED NODES:
+LPM_COMPARE (NetCompare unsigned): _ivl_1
+    0 pin0 O (strong0 strong1): 
+    1 pin1 O (strong0 strong1): 
+    2 pin2 O (strong0 strong1): 0x55556a4b5440 sync_fifo.empty
+    3 pin3 O (strong0 strong1): 
+    4 pin4 O (strong0 strong1): 
+    5 pin5 O (strong0 strong1): 
+    6 pin6 I (strong0 strong1): 0x55556a4b5380 sync_fifo.wr_ptr
+    7 pin7 I (strong0 strong1): 0x55556a4b53e0 sync_fifo.rd_ptr
+NetPartSelect(VP): _ivl_2 #(.,.,.) off=4 wid=1
+    0 pin0 O (strong0 strong1): 0x55556a4b5f50 sync_fifo._ivl_3
+    1 pin1 I (strong0 strong1): 0x55556a4b5380 sync_fifo.wr_ptr
+NetPartSelect(VP): _ivl_4 #(.,.,.) off=4 wid=1
+    0 pin0 O (strong0 strong1): 0x55556a4b6210 sync_fifo._ivl_5
+    1 pin1 I (strong0 strong1): 0x55556a4b53e0 sync_fifo.rd_ptr
+logic: xor #(0,0,0) _ivl_7 scope=sync_fifo
+    0 pin0 O (strong0 strong1): 0x55556a4b6520 sync_fifo._ivl_6
+    1 pin1 I (strong0 strong1): 0x55556a4b5f50 sync_fifo._ivl_3
+    2 pin2 I (strong0 strong1): 0x55556a4b6210 sync_fifo._ivl_5
+NetPartSelect(VP): _ivl_8 #(.,.,.) off=0 wid=4
+    0 pin0 O (strong0 strong1): 0x55556a4b6890 sync_fifo._ivl_9
+    1 pin1 I (strong0 strong1): 0x55556a4b5380 sync_fifo.wr_ptr
+NetPartSelect(VP): _ivl_10 #(.,.,.) off=0 wid=4
+    0 pin0 O (strong0 strong1): 0x55556a4b6be0 sync_fifo._ivl_11
+    1 pin1 I (strong0 strong1): 0x55556a4b53e0 sync_fifo.rd_ptr
+LPM_COMPARE (NetCompare unsigned): _ivl_13
+    0 pin0 O (strong0 strong1): 
+    1 pin1 O (strong0 strong1): 
+    2 pin2 O (strong0 strong1): 0x55556a4b6ef0 sync_fifo._ivl_12
+    3 pin3 O (strong0 strong1): 
+    4 pin4 O (strong0 strong1): 
+    5 pin5 O (strong0 strong1): 
+    6 pin6 I (strong0 strong1): 0x55556a4b6890 sync_fifo._ivl_9
+    7 pin7 I (strong0 strong1): 0x55556a4b6be0 sync_fifo._ivl_11
+logic: and #(0,0,0) _ivl_14 scope=sync_fifo
+    0 pin0 O (strong0 strong1): 0x55556a4b7220 sync_fifo.full
+    1 pin1 I (strong0 strong1): 0x55556a4b6520 sync_fifo._ivl_6
+    2 pin2 I (strong0 strong1): 0x55556a4b6ef0 sync_fifo._ivl_12
+Adder (NetAddSub): _ivl_17 width=5 pin_count=4
+    0 Cout   O (strong0 strong1): 
+    1 DataA  I (strong0 strong1): 0x55556a4b5380 sync_fifo.wr_ptr
+    2 DataB  I (strong0 strong1): 0x55556a4b53e0 sync_fifo.rd_ptr
+    3 Result O (strong0 strong1): 0x55556a4b7590 sync_fifo.occupancy
+    LPM_Direction = ""SUB""
+reduction logic: nor #(0,0,0) _ivl_18 scope=sync_fifo
+    0 pin0 O (strong0 strong1): 0x55556a4b7a60 sync_fifo._ivl_19
+    1 pin1 I (strong0 strong1): 0x55556a4b7220 sync_fifo.full
+logic: and #(0,0,0) _ivl_20 scope=sync_fifo
+    0 pin0 O (strong0 strong1): 0x55556a4b7d20 sync_fifo.wr_accept
+    1 pin1 I (strong0 strong1): 0x55556a4b7d50 sync_fifo.wr_en
+    2 pin2 I (strong0 strong1): 0x55556a4b7a60 sync_fifo._ivl_19
+reduction logic: nor #(0,0,0) _ivl_22 scope=sync_fifo
+    0 pin0 O (strong0 strong1): 0x55556a4b8110 sync_fifo._ivl_23
+    1 pin1 I (strong0 strong1): 0x55556a4b5440 sync_fifo.empty
+logic: and #(0,0,0) _ivl_24 scope=sync_fifo
+    0 pin0 O (strong0 strong1): 0x55556a4b8440 sync_fifo.rd_accept
+    1 pin1 I (strong0 strong1): 0x55556a4b8470 sync_fifo.rd_en
+    2 pin2 I (strong0 strong1): 0x55556a4b8110 sync_fifo._ivl_23
+posedge -> _ivl_26; 
+    0 pin0 I (strong0 strong1): 0x55556a4b9100 sync_fifo.clk
+posedge -> _ivl_28; 
+    0 pin0 I (strong0 strong1): 0x55556a4b9100 sync_fifo.clk
+ELABORATED BRANCHES:
+ELABORATED PROCESSES:
+initial  /* rtl/sync_fifo.sv:76 in sync_fifo */
+  begin
+  end
+always_ff  /* rtl/sync_fifo.sv:58 in sync_fifo */
+  @(_ivl_28)  // rtl/sync_fifo.sv:58
+    if (!(rst_n))
+        begin
+            {rd_ptr} <= 5'd0;
+            {data_out} <= 8'd0;
+            {rd_valid} <= 1'd0;
+        end
+    else
+        begin
+            {rd_valid} <= rd_accept;
+            if (rd_accept)
+                begin
+                    {data_out} <= memory[word=<select=<select=rd_ptr[4:0]['sd0+:4] expr_type=logic>[(0)+:6] expr_type=logic>][7:0];
+                    {rd_ptr} <= (rd_ptr[4:0])+(5'd1);
+                end
+        end
+always_ff  /* rtl/sync_fifo.sv:47 in sync_fifo */
+  @(_ivl_26)  // rtl/sync_fifo.sv:47
+    if (!(rst_n))
+        {wr_ptr} <= 5'd0;
+    else
+        if (wr_accept)
+            begin
+                {memory[word=<select=<select=wr_ptr[4:0]['sd0+:4] expr_type=logic>[(0)+:6] expr_type=logic>]} <= data_in[7:0];
+                {wr_ptr} <= (wr_ptr[4:0])+(5'd1);
+            end

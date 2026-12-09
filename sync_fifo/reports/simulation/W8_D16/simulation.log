@@ -1,0 +1,31 @@
+COMMAND: timeout 120 vvp builds/W8_D16/tb_sync_fifo.vvp +VCD=waves/W8_D16/sync_fifo.vcd
+
+VCD info: dumpfile waves/W8_D16/sync_fifo.vcd opened for output.
+========================================
+SYNCHRONOUS FIFO DIRECTED VERIFICATION
+DATA_WIDTH = 8
+FIFO_DEPTH = 16
+========================================
+TEST 1: Initial reset
+TEST 2: Underflow
+TEST 3: First write/read
+TEST 4: Reset during activity
+TEST 5: FIFO fill
+TEST 6: Overflow
+TEST 7: Simultaneous at full
+TEST 8: Simultaneous while partial
+TEST 9: FIFO drain
+TEST 10: Simultaneous at empty
+TEST 11: Pointer wraparound
+TEST 12: Continuous read/write
+========================================
+ALL DIRECTED FIFO TESTS PASSED
+Checks performed = 193
+Reset operations = 2
+DATA_WIDTH = 8
+FIFO_DEPTH = 16
+========================================
+tb/tb_sync_fifo.sv:383: $finish called at 1946000 (1ps)
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

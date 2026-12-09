@@ -1,0 +1,5 @@
+COMMAND: verilator_coverage --write-info reports/code_coverage/W8_D16/seed_101/coverage.info reports/code_coverage/W8_D16/seed_101/coverage.dat
+
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

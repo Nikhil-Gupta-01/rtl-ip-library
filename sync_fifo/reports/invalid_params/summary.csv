@@ -1,0 +1,5 @@
+test,status,compile_exit_code,simulation_exit_code
+depth_10,PASS,0,1
+depth_1,PASS,0,1
+depth_0,PASS,0,1
+width_0,PASS,0,1

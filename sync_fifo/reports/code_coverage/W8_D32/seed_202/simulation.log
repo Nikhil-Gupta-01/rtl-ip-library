@@ -1,0 +1,42 @@
+COMMAND: timeout 600 builds/code_coverage/W8_D32/Vtb_sync_fifo_regression +SEED=202 +CYCLES=1000 +VCD=waves/code_coverage/W8_D32/seed_202.vcd +verilator+coverage+file+reports/code_coverage/W8_D32/seed_202/coverage.dat
+
+Using user-provided seed
+Using user-provided cycle count
+=======================================
+SEEDED FIFO REGRESSION
+DATA_WIDTH    = 8
+FIFO_DEPTH    = 32
+SEED          = 202
+RANDOM CYCLES = 1000
+=======================================
+Phase 2: Boundary scenarios
+Testing reset during active operation
+Phase 3: Seeded random traffic
+Phase 4: Final drain
+=======================================
+REGRESSION COVERAGE SUMMARY
+Accepted writes    = 468
+Accepted reads     = 467
+Rejected writes    = 123
+Rejected reads     = 148
+Both at empty      = 6
+Both at full       = 1
+Both while partial = 80
+Write wraps        = 14
+Read wraps         = 14
+Idle cycles        = 91
+Scoreboard checks  = 1213
+=======================================
+=======================================
+REGRESSION PASS
+CONFIG = W8_D32
+SEED = 202
+RANDOM CYCLES = 1000
+=======================================
+- tb/tb_sync_fifo_regression.sv:520: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.055 devel
+- Verilator: $finish at 12us; walltime 0.016 s; speed 736.973 us/s
+- Verilator: cpu 0.016 s on 1 threads; allocated 5 MB
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

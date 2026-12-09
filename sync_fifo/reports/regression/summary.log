@@ -1,0 +1,31 @@
+========================================
+REGRESSION CONFIGURATION
+========================================
+Design         : sync_fifo
+Run ID         : regression
+Testbench      : tb_sync_fifo_regression
+Configurations : W8_D16 W8_D32 W16_D32
+Seeds          : 101 202 303
+Cycles         : 1000
+Timeout        : 120 seconds
+Waveform policy: always
+Planned tests  : 9
+========================================
+
+========================================
+REGRESSION SUMMARY
+========================================
+Planned tests       : 9
+Executed tests      : 9
+Passed              : 9
+Failed              : 0
+Timed out           : 0
+Blocked             : 0
+Compilation failures: 0
+
+Reports   : reports/regression
+Builds    : builds/regression
+Waveforms : waves/regression
+CSV       : reports/regression/summary.csv
+========================================
+ALL REGRESSION TESTS PASSED

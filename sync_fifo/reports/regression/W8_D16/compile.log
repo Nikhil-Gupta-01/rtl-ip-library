@@ -1,0 +1,5 @@
+COMMAND: timeout 120 iverilog -g2012 -Wall -s tb_sync_fifo_regression -Ptb_sync_fifo_regression.DATA_WIDTH=8 -Ptb_sync_fifo_regression.FIFO_DEPTH=16 -o builds/regression/W8_D16/tb_sync_fifo_regression.vvp rtl/sync_fifo.sv tb/tb_sync_fifo_regression.sv
+
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

@@ -1,0 +1,23 @@
+
+{
+    "DESIGN_NAME": "sync_fifo",
+
+    "VERILOG_FILES": [
+        "dir::../../rtl/sync_fifo.sv"
+    ],
+
+    "PDK": "sky130A",
+    "STD_CELL_LIBRARY": "sky130_fd_sc_hd",
+
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 10.000,
+
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [0, 0, 200, 200],
+
+    "PNR_SDC_FILE": "dir::../../constraint/design.sdc",
+    "SIGNOFF_SDC_FILE": "dir::../../constraint/design.sdc",
+
+    "SYNTH_PARAMETERS": []
+}
+

@@ -1,0 +1,7 @@
+COMMAND: timeout 120 vvp builds/invalid_params/width_0/sync_fifo.vvp
+
+FATAL: rtl/sync_fifo.sv:78: DATA_WIDTH must be >= 1
+       Time: 0  Scope: sync_fifo
+
+TOOL EXIT CODE: 1
+LOG EXIT CODE: 0

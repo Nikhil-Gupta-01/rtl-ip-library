@@ -1,0 +1,24 @@
+========================================
+NEGATIVE PARAMETER TESTING
+========================================
+Design       : sync_fifo
+RTL top      : sync_fifo
+Run ID       : invalid_params
+Total tests  : 4
+Timeout      : 120 seconds
+========================================
+
+========================================
+NEGATIVE PARAMETER TEST SUMMARY
+========================================
+Total tests  : 4
+Passed       : 4
+Failed       : 0
+Inconclusive : 0
+Timed out    : 0
+
+Reports : reports/invalid_params
+Builds  : builds/invalid_params
+CSV     : reports/invalid_params/summary.csv
+========================================
+ALL NEGATIVE PARAMETER TESTS PASSED

@@ -1,0 +1,5 @@
+COMMAND: timeout 120 iverilog -g2012 -Wall -s sync_fifo -Psync_fifo.DATA_WIDTH=8 -Psync_fifo.FIFO_DEPTH=0 -o builds/invalid_params/depth_0/sync_fifo.vvp rtl/sync_fifo.sv
+
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

@@ -1,0 +1,40 @@
+COMMAND: timeout 120 vvp builds/regression/W8_D32/tb_sync_fifo_regression.vvp +SEED=202 +CYCLES=1000 +VCD=waves/regression/W8_D32/seed_202.vcd
+
+VCD info: dumpfile waves/regression/W8_D32/seed_202.vcd opened for output.
+Using user-provided seed
+Using user-provided cycle count
+=======================================
+SEEDED FIFO REGRESSION
+DATA_WIDTH    = 8
+FIFO_DEPTH    = 32
+SEED          = 202
+RANDOM CYCLES = 1000
+=======================================
+Phase 2: Boundary scenarios
+Testing reset during active operation
+Phase 3: Seeded random traffic
+Phase 4: Final drain
+=======================================
+REGRESSION COVERAGE SUMMARY
+Accepted writes    = 480
+Accepted reads     = 479
+Rejected writes    = 133
+Rejected reads     = 128
+Both at empty      = 5
+Both at full       = 1
+Both while partial = 88
+Write wraps        = 14
+Read wraps         = 14
+Idle cycles        = 81
+Scoreboard checks  = 1210
+=======================================
+=======================================
+REGRESSION PASS
+CONFIG = W8_D32
+SEED = 202
+RANDOM CYCLES = 1000
+=======================================
+tb/tb_sync_fifo_regression.sv:520: $finish called at 12116000 (1ps)
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

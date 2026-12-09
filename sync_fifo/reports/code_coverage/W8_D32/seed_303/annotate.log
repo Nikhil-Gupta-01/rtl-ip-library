@@ -1,0 +1,15 @@
+COMMAND: verilator_coverage --annotate reports/code_coverage/W8_D32/seed_303/annotated --annotate-all --annotate-points --annotate-min 1 reports/code_coverage/W8_D32/seed_303/coverage.dat
+
+Coverage Summary:
+  line      : 100.0% ( 12/ 12)
+  toggle    : 100.0% (598/598)
+  branch    : 100.0% (  7/  7)
+  expr      :  87.5% ( 14/ 16)
+  fsm_state :   0.0% (  0/  0)
+  fsm_arc   :   0.0% (  0/  0)
+Annotation Summary:
+  lines with all attached points covered : 97.3%  (36/37)
+See lines with '%00' in reports/code_coverage/W8_D32/seed_303/annotated
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

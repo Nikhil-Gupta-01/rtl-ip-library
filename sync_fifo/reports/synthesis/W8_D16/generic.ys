@@ -1,0 +1,7 @@
+read_verilog -sv "rtl/sync_fifo.sv"
+hierarchy -check -top sync_fifo -chparam DATA_WIDTH 8 -chparam FIFO_DEPTH 16
+synth -top sync_fifo
+check -assert
+stat
+write_verilog -noattr "reports/synthesis/W8_D16/netlists/sync_fifo_generic.v"
+write_json "reports/synthesis/W8_D16/netlists/sync_fifo_generic.json"

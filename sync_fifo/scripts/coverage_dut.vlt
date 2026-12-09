@@ -1,0 +1,4 @@
+`verilator_config
+
+coverage_off -file "*tb_sync_fifo.sv"
+coverage_off -file "*tb_sync_fifo_regression.sv"

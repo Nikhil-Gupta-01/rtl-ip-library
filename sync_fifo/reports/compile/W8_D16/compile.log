@@ -1,0 +1,5 @@
+COMMAND: iverilog -g2012 -Wall -s tb_sync_fifo -Ptb_sync_fifo.DATA_WIDTH=8 -Ptb_sync_fifo.FIFO_DEPTH=16 -o builds/W8_D16/tb_sync_fifo.vvp rtl/sync_fifo.sv tb/tb_sync_fifo.sv
+
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

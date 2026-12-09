@@ -1,0 +1,7 @@
+COMMAND: timeout 120 vvp builds/invalid_params/depth_10/sync_fifo.vvp
+
+FATAL: rtl/sync_fifo.sv:83: FIFO_DEPTH must be a power of 2 and >= 2
+       Time: 0  Scope: sync_fifo
+
+TOOL EXIT CODE: 1
+LOG EXIT CODE: 0

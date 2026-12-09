@@ -1,0 +1,12 @@
+COMMAND: verilator_coverage --report summary reports/code_coverage/W8_D16/merged/coverage.dat
+
+Coverage Summary:
+  line      : 100.0% ( 12/ 12)
+  toggle    : 100.0% (336/336)
+  branch    : 100.0% (  7/  7)
+  expr      :  87.5% ( 14/ 16)
+  fsm_state :   0.0% (  0/  0)
+  fsm_arc   :   0.0% (  0/  0)
+
+TOOL EXIT CODE: 0
+LOG EXIT CODE: 0

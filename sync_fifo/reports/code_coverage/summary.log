@@ -1,0 +1,31 @@
+========================================
+CODE COVERAGE CONFIGURATION
+========================================
+Design         : sync_fifo
+Run ID         : coverage
+Testbench      : tb_sync_fifo_regression
+Configurations : W8_D16 W8_D32 W16_D32
+Seeds          : 101 202 303
+Cycles         : 1000
+Timeout        : 600 seconds
+Merge coverage : true
+Planned runs   : 9
+========================================
+
+========================================
+CODE COVERAGE SUMMARY
+========================================
+Planned runs         : 9
+Passed simulations   : 9
+Failed simulations   : 0
+Timed out            : 0
+Blocked simulations  : 0
+Compilation failures : 0
+Report failures      : 0
+
+Reports   : reports/code_coverage
+Builds    : builds/code_coverage
+Waveforms : waves/code_coverage
+CSV       : reports/code_coverage/summary.csv
+========================================
+CODE COVERAGE FLOW PASSED
